@@ -5,6 +5,7 @@ import authRoutes from "./routes/auth.routes.js";
 import productRoutes from "./routes/product.routes.js";
 import salesRoutes from "./routes/sales.routes.js";
 import reorderRoutes from "./routes/reorder.routes.js";
+import importRoutes from "./routes/import.routes.js";
 const app = express();
 
 app.use(cors());
@@ -18,6 +19,7 @@ app.use("/auth", authRoutes);
 app.use("/products", productRoutes);
 app.use("/sales", salesRoutes);
 app.use("/reorder", reorderRoutes);
+app.use("/import", importRoutes);
 app.get("/health", (req, res) => {
   res.json({ status: "ok" });
 });
